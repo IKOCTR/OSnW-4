@@ -55,5 +55,9 @@
   <img width="70%" height="70%" alt="image" src="лаба4/4_26.png" />
   <img width="70%" height="70%" alt="image" src="лаба4/4_27.png" />
   <p> o	Настроил автоматическое оповещение при достижении 80% использования дискового пространства (скрипт + cron) </p>
+  <img width="70%" height="70%" alt="image" src="лаба4/4_29.png" />
+  <p aligh=center>1% - только для теста</p>
+  <img width="70%" height="70%" alt="image" src="лаба4/4_30.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_31.png" />
   
 </div>
