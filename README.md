@@ -36,10 +36,15 @@
   
   # 3. Управление файловыми системами:
   <p> o	Создал новый виртуальный диск и подключил его к системе. </p>
-  <img width="70%" height="70%" alt="image" src="лаба4/4_6.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_15.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_16.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_17.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_18.png" />
   <p> o	Отформатировал диск в файловую систему <strong>ext4</strong> и смонтировал его в каталог <strong>/mnt/storage.</strong> </p>
+  <img width="70%" height="70%" alt="image" src="лаба4/4_19.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_20.png" />
   <p> o	Настроил автоматическое монтирование диска при запуске системы.</p>
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_15.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_21.png" />
   
   # 4. Мониторинг дискового пространства:
   <p> o	Использовал команды <strong>du, df, lsblk, fdisk</strong> для анализа использования дискового пространства. </p>
