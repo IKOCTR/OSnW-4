@@ -14,21 +14,15 @@
   <p> o	Настройте автоматические обновления безопасности. </p>
   <p> o	Установил и настроил инструмент <strong>fail2ban</strong> для защиты от брутфорс-атак. </p>
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_5.png" />
-  
-  <p> o	Настройте ежедневный перезапуск Apache с использованием cron. </p>
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_14.png" />
   <!-- <div display="flex">
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_4.png" />
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_5.png" />
   </div> -->
   
-  # 3. Конфигурация сети:
-  <p> o	Изучил файл /etc/network/interfaces и настроил параметры сети. </p>
-  <p> o	Настроил статический IP-адрес для виртуальной машины. </p>
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_7.png" />
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_8.png" />
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_9.png" />
-  <p> o	Проверил сетевую конфигурацию с использованием команд <strong> ifconfig, ip, ping. </strong></p>
+  # 3. Управление файловыми системами:
+  <p> o	Создал новый виртуальный диск и подключил его к системе. </p>
+  <p> o	Отформатировал диск в файловую систему <strong>ext4</strong> и смонтировал его в каталог <strong>/mnt/storage.</strong> </p>
+  <p> o	Настроил автоматическое монтирование диска при запуске системы.</p>
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_15.png" />
   
   # 4. Диагностика сетевых проблем:
