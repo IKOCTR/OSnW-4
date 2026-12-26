@@ -17,11 +17,18 @@
   
   # 2. Обеспечение безопасности системы:
   <p> o	Настроил автоматические обновления безопасности. </p>
-  <p> o	Установил и настроил инструмент <strong>fail2ban</strong> для защиты от брутфорс-атак. </p>
   <img width="70%" height="70%" alt="image" src="лаба4/4_5.png" />
   <img width="70%" height="70%" alt="image" src="лаба4/4_6.png" />
   <img width="70%" height="70%" alt="image" src="лаба4/4_7.png" />
   <img width="70%" height="70%" alt="image" src="лаба4/4_8.png" />
+  <p> o	Установил и настроил инструмент <strong>fail2ban</strong> для защиты от брутфорс-атак. </p>
+  <img width="70%" height="70%" alt="image" src="лаба4/4_9.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_11.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_10.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_12.png" />
+  <p> <strong>ПРОВЕРКА fail2ban</strong></p>
+  <img width="70%" height="70%" alt="image" src="лаба4/4_13.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_14.png" />
   <!-- <div display="flex">
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_4.png" />
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_5.png" />
@@ -29,6 +36,7 @@
   
   # 3. Управление файловыми системами:
   <p> o	Создал новый виртуальный диск и подключил его к системе. </p>
+  <img width="70%" height="70%" alt="image" src="лаба4/4_6.png" />
   <p> o	Отформатировал диск в файловую систему <strong>ext4</strong> и смонтировал его в каталог <strong>/mnt/storage.</strong> </p>
   <p> o	Настроил автоматическое монтирование диска при запуске системы.</p>
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_15.png" />
