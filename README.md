@@ -58,6 +58,5 @@
   <img width="70%" height="70%" alt="image" src="лаба4/4_29.png" />
   <p aligh=center>1% - только для теста</p>
   <img width="70%" height="70%" alt="image" src="лаба4/4_30.png" />
-  <img width="70%" height="70%" alt="image" src="лаба4/4_31.png" />
   
 </div>
