@@ -18,7 +18,10 @@
   # 2. Обеспечение безопасности системы:
   <p> o	Настроил автоматические обновления безопасности. </p>
   <p> o	Установил и настроил инструмент <strong>fail2ban</strong> для защиты от брутфорс-атак. </p>
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_5.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_5.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_6.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_7.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_8.png" />
   <!-- <div display="flex">
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_4.png" />
     <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_5.png" />
