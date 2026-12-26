@@ -3,14 +3,11 @@
 
 <div align="center">
   
-  # 1. Управление пакетами:
-  <p> o	Настроил файл /etc/apt/sources.list для использования официальных и зеркальных репозиториев Debian. </p>
-  <p> o	Создал и запустил bash-скрипт, который устанавливает следующие пакеты: </p>
-  <p><strong>vim, curl, net-tools, apache2</strong></p>
+  # 1. Настройка файрвола:
+  <p> o	Установил и настроил UFW (Uncomplicated Firewall). </p>
+  <p> o	Разрешил только SSH и HTTP/HTTPS. </p>
+  <p>o	Проверил настройки файрвола с помощью команд <strong>ufw status и iptables.</strong></p>
   <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_1.png" />
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_3.png" />
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_2.png" />
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_4.png" />
 
   
   # 2. Работа с системными сервисами:
