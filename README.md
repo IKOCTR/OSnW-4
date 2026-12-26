@@ -48,6 +48,12 @@
   
   # 4. Мониторинг дискового пространства:
   <p> o	Использовал команды <strong>du, df, lsblk, fdisk</strong> для анализа использования дискового пространства. </p>
+  <img width="70%" height="70%" alt="image" src="лаба4/4_22.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_23.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_24.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_25.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_26.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_27.png" />
   <p> o	Настроил автоматическое оповещение при достижении 80% использования дискового пространства (скрипт + cron) </p>
   
 </div>
