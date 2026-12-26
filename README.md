@@ -7,7 +7,7 @@
   <p> o	Установил и настроил UFW (Uncomplicated Firewall). </p>
   <p> o	Разрешил только SSH и HTTP/HTTPS. </p>
   <p>o	Проверил настройки файрвола с помощью команд <strong>ufw status и iptables.</strong></p>
-  <img width="70%" height="70%" alt="image" src="Лаба 3/lab3_1.png" />
+  <img width="70%" height="70%" alt="image" src="лаба4/4_1.png" />
 
   
   # 2. Обеспечение безопасности системы:
